@@ -1,5 +1,3 @@
-# Hyukzz-Nextjs-Blog with typescript
-
 ## 진행 사항 및 설명
 
 <a href="https://younhyuk.notion.site/7a64f4afa4a542d3ac538db12664d97b?v=4bece1a65ac14ed1bd0066b6fb3b1d99" target="_blank" >Blog project 저장소</a>
